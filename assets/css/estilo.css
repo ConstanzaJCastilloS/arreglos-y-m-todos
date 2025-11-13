@@ -1,0 +1,112 @@
+*{
+margin: 0;
+padding: 0;
+}
+
+
+.karla-uniquifier {
+  font-family: "Karla", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: weight;
+  font-style:normal;
+}
+
+
+body {
+  background-color: #ffffff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  font-family: "Karla", sans-serif;
+}
+
+hr {
+  color: rgb(148, 136, 255);
+}
+
+#contenedor{
+  width: 100%;
+  max-width: 600px;
+  background-color: rgb(227, 136, 255);
+  border-radius: 10px;
+  border: solid 2px rgb(148, 136, 255);
+  color: #ffffff;
+  font-family: "Karla", sans-serif;
+}
+
+.header{
+  text-align: center;
+}
+
+.Estadisticas{
+  display: flex;
+  flex-direction: row;
+  justify-content: space-evenly;
+  margin-top: 6px;
+  margin-bottom: 6px;
+
+}
+
+p{
+  margin-bottom: 0px!important;
+}
+
+.nuevaTarea {
+  display: flex;
+  justify-content: center;
+  margin-top: 8px;
+  margin-bottom: 8px;
+}
+
+h4 {
+margin-right: 8px;
+}
+
+#btnAgregar{
+  background-color: antiquewhite;
+  color: #8373ad;
+  border-radius: 8px;
+  border: solid 2px rgb(148, 136, 255);
+  width: 100px;
+}
+
+.texto-tarea{
+  width: 300px;
+}
+
+
+.elementos-tareas {
+  display: grid;
+  grid-template-columns: 80px 1fr 90px;
+  padding: 10px 15px;
+  background-color: #FFFFFF;
+  border-bottom: 1px solid #FFFFFF;
+  font-weight: 700;
+  color: rgb(148, 136, 255);
+}
+
+.lista-tareas {
+  display: grid;
+  grid-template-rows: 80px 1fr 90px;
+  padding: 10px 15px;
+  background-color: #FFFFFF;
+  color: rgb(148, 136, 255);
+  
+  
+}
+
+li {
+  list-style: none;
+}
+
+.acciones {
+  padding-right: 40px;
+}
+
+li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center; 
+  background-color: #ffffff;
+}

@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Métodos de arreglos</title>
+    <link rel="stylesheet" href="./assets/css/estilo.css">
+    <link rel="icon" type="icon/image/png" sizes="32x32" href="./assets/img/favicon/favicon-32x32.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:ital,wght@0,300..900;1,300..900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Karla:ital,wght@0,200..800;1,200..800&family=Libertinus+Serif+Display&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Raleway:ital,wght@0,100..900;1,100..900&family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&family=Roboto+Flex:opsz,wght@8..144,100..1000&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+</head>
+
+
+
+<body>
+    <div class="container" id="contenedor">
+        <div class="header">
+            <h1>To do List</h1>
+        </div>
+        
+        <hr>
+        
+        <div class="Estadisticas">
+            <p>Total: <span id="contador-total">0</span></p>
+            <p>Realizadas: <span id="contador-realizadas">0</span></p>
+        </div>
+       
+        <hr>
+        
+        <div class="nuevaTarea">
+            <h4>Nueva tarea</h4>
+            <div class="contenedor-agregar">
+            <input type="text" class="texto-tarea" id="texto-tarea" class="input">
+            <button class="btn btn-success" type="button" id="btnAgregar">Agregar</button>
+            </div>
+        </div>
+        
+        <div class="seccion-tareas">
+            <div class="elementos-tareas">
+                <p>ID</p>
+                <p>Tarea</p>
+                <p>Acciones</p>
+            </div>
+            <ul id="lista-tareas" class="lista-tareas"></ul>
+        </div>
+
+    </div>
+
+
+<script src="./assets/js/metodos.js"></script>
+</body>
+</html>
